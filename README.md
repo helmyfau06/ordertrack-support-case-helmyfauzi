@@ -143,7 +143,7 @@ Permintaan akses dengan privilese tinggi harus memenuhi persyaratan approval. In
 
 Setiap escalation report harus memberikan konteks, dampak, evidence, informasi yang masih dibutuhkan, dan permintaan investigasi yang jelas kepada tim penerima.
 
-**6. Scope & Limitations**
+## 7. Scope & Limitations
 
 Dokumentasi ini merupakan hasil analisis awal berdasarkan skenario technical test yang diberikan.
 
@@ -153,6 +153,6 @@ Penyebab gangguan belum dapat dinyatakan sebagai confirmed root cause apabila be
 
 Penilaian impact dan urgency merupakan assessment awal berdasarkan informasi skenario, bukan pengganti SLA atau priority matrix resmi organisasi.
 
-**7. Closing Statement**
+## 8. Closing Statement
 
 Repository ini disusun sebagai dokumentasi pendekatan kerja L1 Application Support dalam menangani laporan gangguan dan permintaan layanan secara sistematis, dengan mempertimbangkan kebutuhan operasional, batas kewenangan, keamanan informasi, integritas data, serta efektivitas proses eskalasi.
